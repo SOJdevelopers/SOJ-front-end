@@ -31,6 +31,7 @@
 
 		exec("rm /var/uoj_data/upload/$id -r");
 		exec("rm /var/uoj_data/$id -r");
+		exec("rm /var/uoj_data/prepare_$id -r");
 		dataNewProblem($id);
 	}
 
